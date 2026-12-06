@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner - Kanban Task Manager</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div id="root"></div>
+
+  <!-- React and ReactDOM from CDN. No Babel: the components use
+       React.createElement rather than JSX, because Babel would have to
+       fetch app.jsx over XHR and browsers block that on a file:// page,
+       leaving the board blank when index.html is opened directly. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
